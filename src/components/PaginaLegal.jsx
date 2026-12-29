@@ -79,11 +79,9 @@ function TerminosCondiciones() {
       </Seccion>
       <Seccion titulo="6. Limitacion de responsabilidad">
         <p>
-          <Pendiente>
-            texto de limitacion de responsabilidad, jurisdiccion aplicable y
-            resolucion de controversias definido por el equipo legal del
-            responsable del tratamiento
-          </Pendiente>.
+          PhysicalPicking es un prototipo académico. Las condiciones legales
+          definitivas se establecerán si el sistema se implementa en un entorno
+          real.
         </p>
       </Seccion>
       <Seccion titulo="7. Modificaciones">
